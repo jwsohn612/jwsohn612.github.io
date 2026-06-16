@@ -9,11 +9,11 @@ redirect_from:
 
 Hi, I am Jinwon Sohn from South Korea and currently I am a Principal Researcher at the University of Chicago Booth under the supervision of Prof. Veronika Rockova. I earned my Ph.D. in Statistics at Purdue University under the supervision of Prof. Qifan Song and master degree at Yonsei University under Prof. Taeyoung Park. Before entering the Ph.D. program, I worked at Datarize as a data scientist, contributing to evaluating recommendation models.
 
-My research spans a broad spectrum of methodologies, from classical statistics—such as Bayesian inference and principal-curve estimation—to modern data science and AI, including generative modeling, large language models, fairness-aware learning, and differential privacy. A common thread is my commitment to rigorous theoretical foundations from a statistical perspective: I aim to bridge classical statistics and contemporary machine learning with methods whose properties can be analyzed, justified, and trusted. Recently, I draw on Bayesian nonparametrics, optimal transport, and generative modeling to advance fair, private, and synthetic-data-driven methodology—including statistical matching, causal inference, and a Bayesian view of LLMs—toward trustworthy statistical inference in the era of AI.
+My research asks how statistical guarantees – valid inference, training stability, fairness, and privacy – can be established when data are generated, transformed, or constrained by algorithms such as generative AI. My doctoral work built the generation-side foundation for this question through fairness-aware learning, stable generative modeling, and synthetic-data release, with work appearing in the Journal of the American Statistical Association (JASA), IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), and the International Conference on Artificial Intelligence and Statistics (AISTATS). My current and future work moves to the inferential side, asking, once data are synthetic, privacy-protected, or AI-generated, what conclusions can a statistician trust? 
 
 Research Interests 💡
 ======
-- **Fairness-aware Machine Learning**, **Generative Modeling**, **Bayesian Statistics**, **Differential Privacy**, **Reasoning LLM**, **Imputation**, **Causal Inference**, **Principal Curve**
+- **Statistical foundations for synthetic and AI-generated data**; **Trustworthy statistical machine learning**; **modern Bayesian inference**
 
 News ⭐ 
 ======
