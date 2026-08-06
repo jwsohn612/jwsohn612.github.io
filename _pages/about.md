@@ -25,7 +25,7 @@ News ⭐
 
 - [May 2026] **Sohn, J.**, Song, Q., & Lin, G. [Task-tailored Pre-processing: Fair Downstream Supervised Learning.](https://arxiv.org/abs/2601.11897) (2026+). Accepted in **Transactions on Pattern Analysis and Machine Intelligence** (in-press). 
 
-- [May 2025] Lim, T., Nam, K., and **Sohn, J.** Monotone Curve Estimation with Convex Duality. Under Major Revision in **Journal of American Statistical Association**.
+- [May 2025] Lim, T., Nam, K., and **Sohn, J.** [Monotone Curve Estimation with Convex Duality.](https://arxiv.org/abs/2501.06975). Under Major Revision in **Journal of American Statistical Association**.
 
 - [Oct 2025] My daughter **Yena Sohn** was born! 참 고생 많았다 Sangmi!
 
