@@ -17,6 +17,10 @@ Research Interests 💡
 
 News ⭐ 
 ======
+- [Aug 2026] **Sohn, J.** and Rockova, V. [Private Generative Bootstrap via Blocking.](https://arxiv.org/abs/2608.02480) appeared in arXiv. 
+
+- [Jul 2026] Koo, E, Lim, T., and **Sohn, J.** [Statistical Matching via Schr\" odinger Bridge beyond Conditional Independence.](https://arxiv.org/abs/2606.22770) appeared in arXiv. 
+
 - [June 2026] **Sohn, J.** and Song, Q. [Parallelly Tempered Generative Adversarial Nets: Toward Stabilized Gradients.](https://arxiv.org/abs/2411.11786) (2026+). Accepted in **Journal of American Statistical Association** (in-press).
 
 - [May 2026] **Sohn, J.**, Song, Q., & Lin, G. [Task-tailored Pre-processing: Fair Downstream Supervised Learning.](https://arxiv.org/abs/2601.11897) (2026+). Accepted in **Transactions on Pattern Analysis and Machine Intelligence** (in-press). 
