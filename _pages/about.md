@@ -15,17 +15,17 @@ Research Interests 💡
 ======
 - **Statistical foundations for synthetic and AI-generated data**; **Trustworthy statistical machine learning**; **modern Bayesian inference**
 
-News ⭐ ($\dagger$:alphabetical order)
+News ⭐ (†:alphabetical order)
 ======
 - [Aug 2026] **Sohn, J.** and Rockova, V. [Private Generative Bootstrap via Blocking.](https://arxiv.org/abs/2608.02480) appeared in arXiv. 
 
-- [Jul 2026] Koo, E, Lim, T., and **Sohn, J.$^\dagger$**  [Statistical Matching via Schr\" odinger Bridge beyond Conditional Independence.](https://arxiv.org/abs/2606.22770) appeared in arXiv. 
+- [Jul 2026] Koo, E, Lim, T., and **Sohn, J.<sup>†</sup>**  [Statistical Matching via Schrödinger Bridge beyond Conditional Independence.](https://arxiv.org/abs/2606.22770) appeared in arXiv. 
 
 - [June 2026] **Sohn, J.** and Song, Q. [Parallelly Tempered Generative Adversarial Nets: Toward Stabilized Gradients.](https://arxiv.org/abs/2411.11786) (2026+). Accepted in **Journal of American Statistical Association** (in-press).
 
 - [May 2026] **Sohn, J.**, Song, Q., & Lin, G. [Task-tailored Pre-processing: Fair Downstream Supervised Learning.](https://arxiv.org/abs/2601.11897) (2026+). Accepted in **Transactions on Pattern Analysis and Machine Intelligence** (in-press). 
 
-- [May 2025] Lim, T., Nam, K., and **Sohn, J.$^\dagger$** [Monotone Curve Estimation with Convex Duality.](https://arxiv.org/abs/2501.06975). Under Major Revision in **Journal of American Statistical Association**.
+- [May 2025] Lim, T., Nam, K., and **Sohn, J.<sup>†</sup>** [Monotone Curve Estimation with Convex Duality.](https://arxiv.org/abs/2501.06975). Under Major Revision in **Journal of American Statistical Association**.
 
 - [Oct 2025] My daughter **Yena Sohn** was born! 참 고생 많았다 Sangmi!
 
