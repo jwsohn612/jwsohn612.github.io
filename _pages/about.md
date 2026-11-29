@@ -15,8 +15,10 @@ Research Interests 💡
 ======
 - **Statistical foundations for synthetic and AI-generated data**; **Trustworthy statistical machine learning**; **modern Bayesian inference**
 
-News ⭐ (&ast;: equal contribution, †: corresponding author)
+News ⭐
 ======
+<p style="font-size: 0.8em; color: #777;"><sup>&ast;</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author</p>
+
 - [Nov 2026] **Sohn, J.<sup>†</sup>** and Rockova, V. [Private Generative Bootstrap via Blocking.](https://arxiv.org/abs/2608.02480) is under revision in *JASA*. 
 
 - [Sep 2026] Koo, E., **Sohn, J.<sup>&ast;</sup>**, & Lim, T.  [Statistical Matching via Schrödinger Bridge beyond Conditional Independence.](https://arxiv.org/abs/2606.22770) is accepted by *NeurIPS 2026*. 
@@ -31,11 +33,11 @@ News ⭐ (&ast;: equal contribution, †: corresponding author)
 
 - [July 2025] **Jinwon Sohn** joined Chicago Booth as a postdoc under the supervision of Prof. Veronika Rockova.
 
-Recent Publications 📚
+Selected Publications 📚
 ======
-- Koo, E, **Sohn, J.<sup>&ast;</sup>**, & Lim, T. (2026). Statistical Matching via Schrödinger Bridge beyond Conditional Independence. *NeurIPS*.
+
+- Koo, E., **Sohn, J.<sup>&ast;</sup>**, & Lim, T. (2026). Statistical Matching via Schrödinger Bridge beyond Conditional Independence. *NeurIPS*.
 - **Sohn, J.**, & Song, Q. (2026). Parallelly Tempered Generative Adversarial Nets: Toward Stabilized Gradients. *Journal of the American Statistical Association*. 
 - **Sohn, J.**, Song, Q., & Lin, G. (2026). Task-tailored Pre-processing: Fair Downstream Supervised Learning. *Transactions on Pattern Analysis and Machine Intelligence*. 
 - **Sohn, J.**, Song, Q., & Lin, G. (2024). Fair Supervised Learning with A Simple Random Sampler of Sensitive Attributes. *AISTATS* (pp. 1594-1602). PMLR.
 - Kang, T., Kim, S., **Sohn, J.<sup>&ast;</sup>**, & Awan, J. (2024). Differentially Private Topological Data Analysis. *Journal of Machine Learning Research*.
-- **Sohn, J.**, Jeong, S., Cho, Y. M., & Park, T. (2023). Functional Clustering Methods for Binary Longitudinal Data with Temporal Heterogeneity. *Computational Statistics & Data Analysis*, 185, 107766. 
