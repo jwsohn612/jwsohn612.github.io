@@ -1,0 +1,7 @@
+<ul>
+{%- for p in site.data.publications -%}
+  {%- if include.selected and p.selected != true -%}{%- continue -%}{%- endif -%}
+  <li>{% include pub-authors.html pub=p %}{% if p.year %} ({{ p.year }}){% endif %}.
+  {% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}.{% if p.venue %} <em>{{ p.venue }}</em>{% if p.extra %}, {{ p.extra }}{% endif %}.{% endif %}</li>
+{%- endfor -%}
+</ul>

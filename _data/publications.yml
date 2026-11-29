@@ -1,0 +1,64 @@
+# 논문 목록. 위에서부터 순서대로 표시됩니다.
+# authors: 내 이름 자리에 {me} 를 쓰면 굵게 + mark 기호가 붙습니다.
+# mark: "*" (equal contribution), "†" (corresponding author), 없으면 생략
+# selected: true 이면 메인 페이지 Selected Publications에 표시
+
+- id: matching
+  authors: "Koo, E., {me}, & Lim, T."
+  mark: "*"
+  year: 2026
+  title: "Statistical Matching via Schrödinger Bridge beyond Conditional Independence"
+  venue: "NeurIPS"
+  url: https://arxiv.org/abs/2606.22770
+  selected: true
+
+- id: ptgan
+  authors: "{me} & Song, Q."
+  year: 2026
+  title: "Parallelly Tempered Generative Adversarial Nets: Toward Stabilized Gradients"
+  venue: "Journal of the American Statistical Association"
+  url: https://arxiv.org/abs/2411.11786
+  selected: true
+
+- id: tailored
+  authors: "{me}, Song, Q., & Lin, G."
+  year: 2026
+  title: "Task-tailored Pre-processing: Fair Downstream Supervised Learning"
+  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  url: https://arxiv.org/abs/2601.11897
+  selected: true
+
+- id: fairsampler
+  authors: "{me}, Song, Q., & Lin, G."
+  year: 2024
+  title: "Fair Supervised Learning with A Simple Random Sampler of Sensitive Attributes"
+  venue: "AISTATS"
+  extra: "(pp. 1594–1602). PMLR"
+  selected: true
+
+- id: dptda
+  authors: "Kang, T., Kim, S., {me}, & Awan, J."
+  mark: "*"
+  year: 2024
+  title: "Differentially Private Topological Data Analysis"
+  venue: "Journal of Machine Learning Research"
+  selected: true
+
+- id: bootstrap
+  authors: "{me} & Rockova, V."
+  mark: "†"
+  title: "Private Generative Bootstrap via Blocking"
+  url: https://arxiv.org/abs/2608.02480
+
+- id: monotone
+  authors: "Lim, T., Nam, K., & {me}"
+  mark: "†"
+  title: "Monotone Curve Estimation with Convex Duality"
+  url: https://arxiv.org/abs/2501.06975
+
+- id: csda
+  authors: "{me}, Jeong, S., Cho, Y. M., & Park, T."
+  year: 2023
+  title: "Functional Clustering Methods for Binary Longitudinal Data with Temporal Heterogeneity"
+  venue: "Computational Statistics & Data Analysis"
+  extra: "185, 107766"

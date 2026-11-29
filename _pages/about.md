@@ -19,25 +19,9 @@ News ⭐
 ======
 <p style="font-size: 0.8em; color: #777;"><sup>&#42;</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author</p>
 
-- [Nov 2026] **Sohn, J.<sup>†</sup>** and Rockova, V. [Private Generative Bootstrap via Blocking.](https://arxiv.org/abs/2608.02480) is under revision in **Journal of the American Statistical Association**. 
-
-- [Oct 2026] Koo, E., **Sohn, J.<sup>&#42;</sup>**, & Lim, T.  [Statistical Matching via Schrödinger Bridge beyond Conditional Independence.](https://arxiv.org/abs/2606.22770) is accepted by **NeurIPS 2026**. 
-
-- [Oct 2026] **Sohn, J.**, Song, Q., & Lin, G. [Task-tailored Pre-processing: Fair Downstream Supervised Learning.](https://arxiv.org/abs/2601.11897) (2026). appeared in **Transactions on Pattern Analysis and Machine Intelligence**. 
-
-- [July 2026] **Sohn, J.** and Song, Q. [Parallelly Tempered Generative Adversarial Nets: Toward Stabilized Gradients.](https://arxiv.org/abs/2411.11786) (2026). appeared in **Journal of the American Statistical Association**.
-
-- [May 2025] Lim, T., Nam, K., and **Sohn, J.<sup>†</sup>** [Monotone Curve Estimation with Convex Duality.](https://arxiv.org/abs/2501.06975). Under Major Revision in **Journal of the American Statistical Association**.
-
-- [Oct 2025] My daughter **Yena Sohn** was born! 참 고생 많았다 Sangmi!
-
-- [July 2025] **Jinwon Sohn** joined Chicago Booth as a postdoc under the supervision of Prof. Veronika Rockova.
+{% include news-list.html %}
 
 Selected Publications 📚
 ======
 
-- Koo, E., **Sohn, J.<sup>&#42;</sup>**, & Lim, T. (2026). Statistical Matching via Schrödinger Bridge beyond Conditional Independence. *NeurIPS*.
-- **Sohn, J.**, & Song, Q. (2026). Parallelly Tempered Generative Adversarial Nets: Toward Stabilized Gradients. *Journal of the American Statistical Association*. 
-- **Sohn, J.**, Song, Q., & Lin, G. (2026). Task-tailored Pre-processing: Fair Downstream Supervised Learning. *Transactions on Pattern Analysis and Machine Intelligence*. 
-- **Sohn, J.**, Song, Q., & Lin, G. (2024). Fair Supervised Learning with A Simple Random Sampler of Sensitive Attributes. *AISTATS* (pp. 1594-1602). PMLR.
-- Kang, T., Kim, S., **Sohn, J.<sup>&#42;</sup>**, & Awan, J. (2024). Differentially Private Topological Data Analysis. *Journal of Machine Learning Research*.
+{% include pub-list.html selected=true %}

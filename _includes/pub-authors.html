@@ -1,0 +1,2 @@
+{%- capture me -%}<strong>Sohn, J.{% if include.pub.mark %}<sup>{% if include.pub.mark == "*" %}&#42;{% else %}{{ include.pub.mark }}{% endif %}</sup>{% endif %}</strong>{%- endcapture -%}
+{{- include.pub.authors | replace: "{me}", me -}}

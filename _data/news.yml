@@ -1,0 +1,29 @@
+# 뉴스. 날짜(YYYY-MM) 기준으로 자동 최신순 정렬됩니다.
+# pub: publications.yml의 id를 쓰면 저자·제목·링크가 자동으로 붙습니다.
+# text: 마크다운 사용 가능
+
+- date: 2026-11
+  pub: bootstrap
+  text: "is under revision in **Journal of the American Statistical Association**."
+
+- date: 2026-10
+  pub: matching
+  text: "is accepted by **NeurIPS 2026**."
+
+- date: 2026-10
+  pub: tailored
+  text: "appeared in **IEEE Transactions on Pattern Analysis and Machine Intelligence**."
+
+- date: 2026-07
+  pub: ptgan
+  text: "appeared in **Journal of the American Statistical Association**."
+
+- date: 2025-10
+  text: "My daughter **Yena Sohn** was born! 참 고생 많았다 Sangmi!"
+
+- date: 2025-07
+  text: "**Jinwon Sohn** joined Chicago Booth as a postdoc under the supervision of Prof. Veronika Rockova."
+
+- date: 2025-05
+  pub: monotone
+  text: "Under Major Revision in **Journal of the American Statistical Association**."
