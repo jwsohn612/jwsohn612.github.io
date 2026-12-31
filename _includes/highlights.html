@@ -1,0 +1,26 @@
+<style>
+.hl{margin:0 0 1.6em;padding-left:1em;border-left:3px solid #d0d7e2}
+.hl-venue{font-size:.72em;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:#888}
+.hl-take{font-size:1.02em;font-weight:bold;margin:.15em 0 .3em;line-height:1.4}
+.hl-why{font-size:.85em;color:#555;margin:0 0 .45em;line-height:1.5}
+.hl-links{font-size:.8em}
+.hl-links a,.hl-links button{display:inline-block;margin:0 .35em .3em 0;padding:.05em .6em;border:1px solid #c5ccd8;border-radius:3px;background:#fff;color:#444!important;text-decoration:none!important;font:inherit;cursor:pointer}
+.hl-links a:hover,.hl-links button:hover{border-color:#52adc8;color:#52adc8!important}
+.hl pre{display:none}
+</style>
+{%- for p in site.data.publications -%}{%- if p.highlight -%}
+<div class="hl">
+<div class="hl-venue">{{ p.venue }}{% if p.year %} · {{ p.year }}{% endif %}</div>
+<div class="hl-take">{{ p.takeaway }}</div>
+<div class="hl-why">{{ p.why }}</div>
+<div class="hl-links">
+{%- if p.doi -%}<a href="https://doi.org/{{ p.doi }}">Paper</a>{%- endif -%}
+{%- if p.url -%}<a href="{{ p.url }}">arXiv</a>{%- endif -%}
+{%- if p.code -%}<a href="{{ p.code }}">Code</a>{%- endif -%}
+{%- if p.bibtex -%}<button type="button" onclick="hlCopy(this)">BibTeX</button><pre>{{ p.bibtex | escape }}</pre>{%- endif -%}
+</div>
+</div>
+{%- endif -%}{%- endfor -%}
+<script>
+function hlCopy(b){var t=b.nextElementSibling.textContent;navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent='Copied!';setTimeout(function(){b.textContent=o},1500)})}
+</script>

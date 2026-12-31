@@ -1,6 +1,7 @@
 # 논문 목록. 위에서부터 순서대로 표시됩니다.
 # authors: 내 이름 자리에 @me 를 쓰면 굵게 + mark 기호가 붙습니다.
 # mark: "*" (equal contribution), "†" (corresponding author), 없으면 생략
+# highlight: true 이면 Research Highlights에 표시 (takeaway, why, doi, code, bibtex)
 # selected: true 이면 메인 페이지 Selected Publications에 표시
 
 - id: matching
@@ -11,7 +12,16 @@
   venue: "NeurIPS"
   url: https://arxiv.org/abs/2606.22770
   selected: true
-
+  highlight: true
+  takeaway: "Combine two datasets that never observed Y and Z together, and still recover how Y and Z depend on each other."
+  why: "Classical statistical matching assumes conditional independence, so the imported variable adds nothing. A dependency-aware Schrödinger bridge provably improves on that baseline."
+  bibtex: |
+    @article{koo2026statistical,
+      title   = {Statistical Matching via Schr{\"o}dinger Bridge beyond Conditional Independence},
+      author  = {Koo, Eunho and Lim, Tongseok and Sohn, Jinwon},
+      journal = {arXiv preprint arXiv:2606.22770},
+      year    = {2026}
+    }
 - id: ptgan
   authors: "@me & Song, Q."
   year: 2026
@@ -19,7 +29,21 @@
   venue: "Journal of the American Statistical Association"
   url: https://arxiv.org/abs/2411.11786
   selected: true
-
+  highlight: true
+  doi: 10.1080/01621459.2026.2688612
+  takeaway: "Stabilize GAN training on multimodal data by teaching one generator a whole ladder of tempered distributions."
+  why: "Links mode collapse to gradient variance and reduces it, in the spirit of parallel tempering; improves image and tabular synthesis, including fair synthetic data."
+  bibtex: |
+    @article{sohn2026parallelly,
+      title   = {Parallelly Tempered Generative Adversarial Nets: Toward Stabilized Gradients},
+      author  = {Sohn, Jinwon and Song, Qifan},
+      journal = {Journal of the American Statistical Association},
+      volume  = {121},
+      number  = {555},
+      pages   = {1868--1880},
+      year    = {2026},
+      doi     = {10.1080/01621459.2026.2688612}
+    }
 - id: tailored
   authors: "@me, Song, Q., & Lin, G."
   mark: "†"
@@ -28,7 +52,21 @@
   venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
   url: https://arxiv.org/abs/2601.11897
   selected: true
-
+  highlight: true
+  doi: 10.1109/TPAMI.2026.3697632
+  takeaway: "Transform the data once, so that any model trained on it afterwards is fairer without giving up much accuracy."
+  why: "Data-only fairness maps over-regularize. A task-aware map comes with sufficient conditions guaranteeing fairness and utility for arbitrary downstream models."
+  bibtex: |
+    @article{sohn2026task,
+      title   = {Task-Tailored Pre-Processing: Fair Downstream Supervised Learning},
+      author  = {Sohn, Jinwon and Song, Qifan and Lin, Guang},
+      journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+      volume  = {48},
+      number  = {10},
+      pages   = {12458--12471},
+      year    = {2026},
+      doi     = {10.1109/TPAMI.2026.3697632}
+    }
 - id: fairsampler
   authors: "@me, Song, Q., & Lin, G."
   mark: "†"
