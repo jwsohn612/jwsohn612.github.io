@@ -22,6 +22,19 @@
       journal = {arXiv preprint arXiv:2606.22770},
       year    = {2026}
     }
+  page: /research/statistical-matching/
+  authors_full: ["Eunho Koo", "Tongseok Lim", "Jinwon Sohn"]
+  pub_date: 2026/06/22
+  arxiv_id: "2606.22770"
+  keywords: "statistical matching, data fusion, Schrödinger bridge, optimal transport, missing data, imputation, conditional independence"
+  summary: "Statistical matching merges two datasets that share covariates X but record different variables, Y in one and Z in the other. Classical methods assume Y and Z are conditionally independent given X, which makes the problem identifiable but means the merged variable adds no predictive information. We build a dependency-aware Schrödinger bridge that starts from the conditional-independence baseline and adds a transport-based compatibility cost, so the imputed joint distribution can carry genuine Y–Z dependence. We give a sufficient condition under which the learned bridge strictly improves on the baseline, show exact joint recovery in the Gaussian case, and provide bidirectional imputation rules."
+  faq:
+    - q: "How can I combine two datasets that never measured the same variables together?"
+      a: "This is the statistical matching (data fusion) problem. The paper imputes the missing variables with a Schrödinger bridge that couples the two databases through their shared covariates, producing a joint dataset of (X, Y, Z)."
+    - q: "Why is the conditional independence assumption a problem in data fusion?"
+      a: "Under conditional independence, the imported variable carries no extra information about the other once X is known, so downstream analyses of the Y–Z relationship are biased toward zero. The proposed bridge relaxes this assumption and provably improves on the conditional-independence baseline under a stated sufficient condition."
+    - q: "When does this method help most?"
+      a: "Gains in downstream prediction are largest when Y and Z are strongly dependent beyond what X explains."
 - id: ptgan
   authors: "@me & Song, Q."
   year: 2026
@@ -44,6 +57,23 @@
       year    = {2026},
       doi     = {10.1080/01621459.2026.2688612}
     }
+  page: /research/parallelly-tempered-gan/
+  authors_full: ["Jinwon Sohn", "Qifan Song"]
+  pub_date: 2026/07/03
+  volume: 121
+  issue: 555
+  firstpage: 1868
+  lastpage: 1880
+  arxiv_id: "2411.11786"
+  keywords: "generative adversarial networks, GAN training stability, mode collapse, parallel tempering, gradient variance, synthetic data, tabular data synthesis, fair data generation"
+  summary: "GAN training is often unstable and prone to mode collapse. We analyze this instability by linking it to multimodality of the target distribution through the variance of gradient estimates. We then train the generator on a family of tempered distributions obtained by convex interpolation, learning all of them simultaneously — an idea that resonates with parallel tempering in statistics. Simulations on image and tabular data show improvements over popular training strategies, and theory attributes the gain to reduced gradient variance. The framework also extends to fair synthetic data generation."
+  faq:
+    - q: "Why does GAN training become unstable or collapse to a few modes?"
+      a: "The paper shows that when the target distribution is multimodal, gradient estimates for the generator have high variance, which drives instability and mode collapse."
+    - q: "How can I stabilize GAN training on multimodal data?"
+      a: "Train a single generator on a ladder of tempered distributions created by convex interpolation, in the spirit of parallel tempering. This reduces gradient variance and improves sample quality on image and tabular data."
+    - q: "Can this be used for fair synthetic data?"
+      a: "Yes. The paper includes a variant of the framework for fair synthetic data generation."
 - id: tailored
   authors: "@me, Song, Q., & Lin, G."
   mark: "†"
@@ -67,6 +97,23 @@
       year    = {2026},
       doi     = {10.1109/TPAMI.2026.3697632}
     }
+  page: /research/task-tailored-preprocessing/
+  authors_full: ["Jinwon Sohn", "Qifan Song", "Guang Lin"]
+  pub_date: 2026/10/01
+  volume: 48
+  issue: 10
+  firstpage: 12458
+  lastpage: 12471
+  arxiv_id: "2601.11897"
+  keywords: "algorithmic fairness, fair representation learning, pre-processing, HGR maximal correlation, fairness-utility trade-off, downstream supervised learning"
+  summary: "Pre-processing methods for fairness transform data before any model is trained. Data-fairness approaches build an intermediate distribution without regard to the downstream task, and we argue they over-regularize as measured by the HGR correlation. We propose a task-tailored pre-processing approach that accounts for the fairness–utility trade-off when building the map, and give sufficient conditions under which arbitrary downstream models trained on the transformed data retain fairness gains and preserve utility. Experiments on tabular and image datasets show consistent trade-offs across several downstream models."
+  faq:
+    - q: "How can I make data fair once, so that any model trained on it later is also fair?"
+      a: "Use task-tailored pre-processing: learn a transformation of the data that accounts for the supervised task. The paper gives sufficient conditions under which any downstream model trained on the transformed data keeps both fairness and utility."
+    - q: "Why do standard fair pre-processing methods lose too much accuracy?"
+      a: "Methods that only target fairness of the data distribution ignore the prediction task, and the paper shows they over-regularize when measured by the HGR maximal correlation."
+    - q: "Does this work beyond tabular data?"
+      a: "Yes. Experiments cover both tabular and image datasets and several downstream models."
 - id: fairsampler
   authors: "@me, Song, Q., & Lin, G."
   mark: "†"

@@ -1,0 +1,18 @@
+# Jinwon Sohn
+
+> Statistician (Principal Researcher, University of Chicago Booth School of Business; Ph.D. in Statistics, Purdue University). Research on trustworthy statistical inference when data are generated, privatized, or transformed by AI: valid inference with synthetic and AI-generated data, stable generative modeling, algorithmic fairness, and differential privacy.
+
+## Selected papers
+
+- [Statistical Matching via Schrödinger Bridge beyond Conditional Independence](https://jinwonsohn.com/research/statistical-matching/): Koo, Sohn, Lim. NeurIPS 2026 (arXiv:2606.22770). Data fusion of two datasets that never jointly observed Y and Z, recovering Y–Z dependence beyond the conditional independence assumption via a Schrödinger bridge.
+- [Parallelly Tempered Generative Adversarial Nets: Toward Stabilized Gradients](https://jinwonsohn.com/research/parallelly-tempered-gan/): Sohn, Song. Journal of the American Statistical Association, 2026. Stabilizes GAN training and reduces mode collapse on multimodal targets by training one generator on tempered distributions (parallel tempering), lowering gradient variance; includes fair synthetic data generation.
+- [Task-Tailored Pre-Processing: Fair Downstream Supervised Learning](https://jinwonsohn.com/research/task-tailored-preprocessing/): Sohn, Song, Lin. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026. Fair pre-processing with guarantees that arbitrary downstream models trained on the transformed data retain fairness and utility.
+- Fair Supervised Learning with A Simple Random Sampler of Sensitive Attributes: Sohn, Song, Lin. AISTATS 2024.
+- Differentially Private Topological Data Analysis: Kang, Kim, Sohn, Awan. Journal of Machine Learning Research, 2024. Code: https://github.com/jwsohn612/DPTDA
+
+## Links
+
+- Homepage: https://jinwonsohn.com/
+- CV: https://jinwonsohn.com/cv/
+- GitHub: https://github.com/jwsohn612
+- ORCID: https://orcid.org/0009-0007-0972-352X

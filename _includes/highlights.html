@@ -14,7 +14,7 @@
 <div class="hl-take">{{ p.takeaway }}</div>
 <div class="hl-why">{{ p.why }}</div>
 <div class="hl-links">
-{%- if p.doi -%}<a href="https://doi.org/{{ p.doi }}">Paper</a>{%- endif -%}
+{%- if p.page -%}<a href="{{ p.page }}">Details</a>{%- endif -%}{%- if p.doi -%}<a href="https://doi.org/{{ p.doi }}">Paper</a>{%- endif -%}
 {%- if p.url -%}<a href="{{ p.url }}">arXiv</a>{%- endif -%}
 {%- if p.code -%}<a href="{{ p.code }}">Code</a>{%- endif -%}
 {%- if p.bibtex -%}<button type="button" onclick="hlCopy(this)">BibTeX</button><pre>{{ p.bibtex | escape }}</pre>{%- endif -%}
