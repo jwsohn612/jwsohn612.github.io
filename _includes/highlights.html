@@ -8,9 +8,9 @@
 .hl-links a:hover,.hl-links button:hover{border-color:#52adc8;color:#52adc8!important}
 .hl pre{display:none}
 </style>
-{%- for p in site.data.publications -%}{%- if p.highlight -%}
+{%- assign hls = site.data.publications | where_exp: "x", "x.highlight" | sort: "highlight" -%}{%- for p in hls -%}{%- if p.highlight -%}
 <div class="hl">
-<div class="hl-venue">{{ p.venue }}{% if p.year %} · {{ p.year }}{% endif %}</div>
+<div class="hl-venue">{{ p.venue | default: p.status }}{% if p.year %} · {{ p.year }}{% endif %}</div>
 <div class="hl-take">{{ p.takeaway }}</div>
 <div class="hl-why">{{ p.why }}</div>
 <div class="hl-links">

@@ -1,6 +1,6 @@
 <style>.hl-links a{display:inline-block;margin:0 .35em .3em 0;padding:.05em .6em;border:1px solid #c5ccd8;border-radius:3px;color:#444!important;text-decoration:none!important}.hl-links a:hover{border-color:#52adc8;color:#52adc8!important}</style>
 {%- assign p = site.data.publications | where: "id", page.pub_id | first -%}
-<p style="color:#666;font-size:.9em;">{% include pub-authors.html pub=p %}{% if p.venue %} · <em>{{ p.venue }}</em>{% endif %}{% if p.year %}, {{ p.year }}{% endif %}</p>
+<p style="color:#666;font-size:.9em;">{% include pub-authors.html pub=p %}{% if p.venue %} · <em>{{ p.venue }}</em>{% elsif p.status %} · <em>{{ p.status }}</em>{% endif %}{% if p.year %}, {{ p.year }}{% endif %}</p>
 <p class="hl-links" style="font-size:.85em;">
 {%- if p.doi -%}<a href="https://doi.org/{{ p.doi }}">Paper</a> {% endif -%}
 {%- if p.url -%}<a href="{{ p.url }}">arXiv</a> {% endif -%}
