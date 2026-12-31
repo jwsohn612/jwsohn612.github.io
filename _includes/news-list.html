@@ -1,9 +1,15 @@
-<ul>
 {%- assign items = site.data.news | sort: "date" | reverse -%}
-{%- for n in items -%}
-  {%- assign d = n.date | append: "-01" -%}
-  <li>[{{ d | date: "%b %Y" }}]
-  {% if n.pub %}{% assign p = site.data.publications | where: "id", n.pub | first %}{% include pub-authors.html pub=p %} {% if p.url %}<a href="{{ p.url }}">{{ p.title }}.</a>{% else %}{{ p.title }}.{% endif %}{% endif %}
-  {{ n.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+<ul class="news-list">
+{%- for n in items limit: 5 -%}{%- assign d = n.date | append: "-01" -%}
+<li><strong>[{{ d | date: "%b %Y" }}]</strong> {{ n.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
 {%- endfor -%}
 </ul>
+{%- if items.size > 5 -%}
+<details style="margin:-.5em 0 1em;font-size:.9em;"><summary style="cursor:pointer;color:#52adc8;">More news</summary>
+<ul class="news-list">
+{%- for n in items offset: 5 -%}{%- assign d = n.date | append: "-01" -%}
+<li><strong>[{{ d | date: "%b %Y" }}]</strong> {{ n.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+{%- endfor -%}
+</ul>
+</details>
+{%- endif -%}

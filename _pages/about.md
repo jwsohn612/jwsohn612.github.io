@@ -24,11 +24,6 @@ Research Highlights 🔍
 
 News ⭐
 ======
-<p style="font-size: 0.8em; color: #777;"><sup>&#42;</sup> Equal contribution &nbsp; <sup>†</sup> Corresponding author</p>
-
 {% include news-list.html %}
 
-Selected Publications 📚
-======
-
-{% include pub-list.html selected=true %}
+<p style="font-size:.9em;color:#666;margin-top:2em;">Full publication list: <a href="/cv/">CV</a> · <a href="https://scholar.google.com/citations?user=UkXUaxAAAAAJ">Google Scholar</a> · <a href="https://orcid.org/0009-0007-0972-352X">ORCID</a></p>
