@@ -16,14 +16,16 @@
   takeaway: "Combine two datasets that never observed Y and Z together, and still recover how Y and Z depend on each other."
   why: "Classical statistical matching assumes conditional independence, so the imported variable adds nothing. A dependency-aware Schrödinger bridge provably improves on that baseline."
   bibtex: |
-    @article{koo2026statistical,
-      title   = {Statistical Matching via Schr{\"o}dinger Bridge beyond Conditional Independence},
-      author  = {Koo, Eunho and Lim, Tongseok and Sohn, Jinwon},
-      journal = {arXiv preprint arXiv:2606.22770},
-      year    = {2026}
+    @inproceedings{koo2026statistical,
+      title     = {Statistical Matching via Schr\"odinger Bridge beyond Conditional Independence},
+      author    = {Eunho Koo and Jinwon Sohn and Tongseok Lim},
+      booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},
+      year      = {2026},
+      url       = {https://openreview.net/forum?id=21LjLAuU0D}
     }
   page: /research/statistical-matching/
-  authors_full: ["Eunho Koo", "Tongseok Lim", "Jinwon Sohn"]
+  authors_full: ["Eunho Koo", "Jinwon Sohn", "Tongseok Lim"]
+  conference: "The Fortieth Annual Conference on Neural Information Processing Systems"
   pub_date: 2026/06/22
   arxiv_id: "2606.22770"
   keywords: "statistical matching, data fusion, Schrödinger bridge, optimal transport, missing data, imputation, conditional independence"
